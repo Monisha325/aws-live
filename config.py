@@ -1,0 +1,6 @@
+customhost = "employee.cr4c4c6s0dm7.ap-south-1.rds.amazonaws.com"
+customuser = "admin"
+custompass = "Monisha0309"
+customdb = "employee"
+custombucket = "amzn-demo-bucket-employee"
+customregion = "ap-south-1"
