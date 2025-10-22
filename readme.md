@@ -146,5 +146,4 @@ python app.py
 
 **Monisha**
 
-* Email: `your-email@example.com`
-* GitHub: `[your-github-link]`
+* Email: `pmonisha2@gitam.in`
